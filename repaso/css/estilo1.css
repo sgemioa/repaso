@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(7, 156, 107);
+}
+h1{
+    color: red;
+}
+p{
+    background-color: gold;
+    color: silver;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
